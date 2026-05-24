@@ -1,0 +1,42 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+
+body {
+  font-family:'Times New Roman', Times, serif;
+  text-align: center;
+  background-image: url("background.avif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.container {
+  margin-top: 100px;
+  background:rgba(255, 255, 255, 0.695);
+  padding: 20px;
+  border-radius: 30px;
+  display: inline-block;
+}
+
+input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid gray;
+}
+
+button {
+  padding: 10px;
+  margin-left: 10px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+#result {
+  margin-top: 20px;
+}
